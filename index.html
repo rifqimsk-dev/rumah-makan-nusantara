@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rumah Makan Nusantara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#DC2626", // merah
+              secondary: "#F97316", // orange
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      header {
+        transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+      }
+    </style>
+  </head>
+
+  <body class="font-sans text-gray-800">
+    <!-- ================= HEADER (GLASS MOBILE) ================= -->
+    <header
+      class="sticky top-0 z-50 bg-white/70 backdrop-blur-md sm:bg-white sm:backdrop-blur-0 shadow"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 py-2 sm:py-4 flex justify-between items-center"
+      >
+        <!-- Judul Usaha -->
+        <h1
+          class="text-lg sm:text-2xl font-bold text-primary truncate max-w-[180px] sm:max-w-none"
+        >
+          Rumah Makan Nusantara
+        </h1>
+
+        <!-- CTA -->
+        <a
+          href="#menu"
+          class="bg-primary text-white text-sm sm:text-base px-3 py-1.5 sm:px-5 sm:py-2 rounded-full hover:bg-secondary transition"
+        >
+          <span class="sm:hidden">🍽️</span>
+          <span class="hidden sm:inline">Lihat Menu</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white">
+      <div
+        class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div>
+          <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-4">
+            Sajian Nusantara <br />
+            Lezat & Autentik
+          </h2>
+          <p class="text-lg text-white/90 mb-8">
+            Nikmati berbagai menu khas Indonesia dengan rasa rumahan, cocok
+            untuk keluarga dan acara spesial.
+          </p>
+          <a
+            href="https://wa.me/6281234567890"
+            class="inline-block bg-white text-primary font-semibold px-8 py-4 rounded-full shadow hover:bg-gray-100 transition"
+          >
+            Pesan via WhatsApp
+          </a>
+        </div>
+
+        <div class="relative">
+          <img
+            src="https://plus.unsplash.com/premium_photo-1677528572577-d8fd0aa3c88a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            class="rounded-2xl shadow-2xl w-full object-cover"
+            alt="Makanan Nusantara"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KATEGORI ================= -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold mb-12 text-primary">Kategori Makanan</h3>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+          <div
+            class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition"
+          >
+            <span class="text-4xl">🍚</span>
+            <h4 class="font-semibold mt-4">Makanan Utama</h4>
+          </div>
+          <div
+            class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition"
+          >
+            <span class="text-4xl">🍜</span>
+            <h4 class="font-semibold mt-4">Menu Berkuah</h4>
+          </div>
+          <div
+            class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition"
+          >
+            <span class="text-4xl">🥤</span>
+            <h4 class="font-semibold mt-4">Minuman</h4>
+          </div>
+          <div
+            class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition"
+          >
+            <span class="text-4xl">🍰</span>
+            <h4 class="font-semibold mt-4">Dessert</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU POPULER ================= -->
+    <section id="menu" class="py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-12 text-primary">
+          Menu Favorit Pelanggan
+        </h3>
+
+        <div class="grid md:grid-cols-3 gap-10">
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-2xl shadow hover:shadow-2xl transition overflow-hidden group"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1680674814945-7945d913319c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="h-52 w-full object-cover group-hover:scale-105 transition duration-300"
+            />
+
+            <div class="p-6">
+              <h4 class="font-semibold text-lg">Nasi Goreng Spesial</h4>
+
+              <!-- RATING -->
+              <div class="flex items-center gap-1 text-yellow-400 mt-2">
+                ★ ★ ★ ★ ☆
+                <span class="text-gray-500 text-sm ml-2">(4.5)</span>
+              </div>
+
+              <p class="text-gray-500 text-sm mt-3">
+                Nasi goreng khas dengan telur, ayam, dan bumbu rahasia.
+              </p>
+
+              <div class="flex items-center justify-between mt-5">
+                <span class="text-primary font-bold text-lg">Rp 25.000</span>
+
+                <!-- CTA -->
+                <a
+                  href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20pesan%20Nasi%20Goreng%20Spesial"
+                  class="bg-primary text-white px-4 py-2 rounded-full text-sm hover:bg-secondary transition"
+                >
+                  Pesan Sekarang
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-2xl shadow hover:shadow-2xl transition overflow-hidden group"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1630315500315-43112e2bfd88?q=80&w=1073&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="h-52 w-full object-cover group-hover:scale-105 transition duration-300"
+            />
+
+            <div class="p-6">
+              <h4 class="font-semibold text-lg">Ayam Bakar Madu</h4>
+
+              <div class="flex items-center gap-1 text-yellow-400 mt-2">
+                ★ ★ ★ ★ ★
+                <span class="text-gray-500 text-sm ml-2">(5.0)</span>
+              </div>
+
+              <p class="text-gray-500 text-sm mt-3">
+                Ayam bakar empuk dengan saus madu manis gurih.
+              </p>
+
+              <div class="flex items-center justify-between mt-5">
+                <span class="text-primary font-bold text-lg">Rp 30.000</span>
+
+                <a
+                  href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20pesan%20Ayam%20Bakar%20Madu"
+                  class="bg-primary text-white px-4 py-2 rounded-full text-sm hover:bg-secondary transition"
+                >
+                  Pesan Sekarang
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD -->
+          <div
+            class="bg-white rounded-2xl shadow hover:shadow-2xl transition overflow-hidden group"
+          >
+            <img
+              src="https://media.istockphoto.com/id/1026593554/id/foto/makanan-bali-dengan-sup-ayam.jpg?s=2048x2048&w=is&k=20&c=m4dHaBClSFkGhATPtPz85TVJpfvB8iHfgBrkDDkGAug="
+              class="h-52 w-full object-cover group-hover:scale-105 transition duration-300"
+            />
+
+            <div class="p-6">
+              <h4 class="font-semibold text-lg">Soto Ayam</h4>
+
+              <div class="flex items-center gap-1 text-yellow-400 mt-2">
+                ★ ★ ★ ★ ☆
+                <span class="text-gray-500 text-sm ml-2">(4.7)</span>
+              </div>
+
+              <p class="text-gray-500 text-sm mt-3">
+                Soto ayam hangat dengan kuah segar dan rempah khas.
+              </p>
+
+              <div class="flex items-center justify-between mt-5">
+                <span class="text-primary font-bold text-lg">Rp 20.000</span>
+
+                <a
+                  href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20pesan%20Soto%20Ayam"
+                  class="bg-primary text-white px-4 py-2 rounded-full text-sm hover:bg-secondary transition"
+                >
+                  Pesan Sekarang
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERI ================= -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-12 text-primary">
+          Galeri Makanan
+        </h3>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+            class="rounded-xl shadow"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1551218808-94e220e084d2"
+            class="rounded-xl shadow"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1606787366850-de6330128bfc"
+            class="rounded-xl shadow"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"
+            class="rounded-xl shadow"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-primary text-white">
+      <div class="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-8">
+        <div>
+          <h4 class="text-xl font-bold">Rumah Makan Nusantara</h4>
+          <p class="text-white/80 mt-3">
+            Jl. Contoh Alamat No. 123<br />
+            Kota Anda
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Kontak</h4>
+          <p>📞 0812-3456-7890</p>
+          <p>📧 info@rumahmakan.com</p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold mb-3">Media Sosial</h4>
+          <div class="flex gap-4">
+            <a href="#" class="hover:underline">Instagram</a>
+            <a href="#" class="hover:underline">Facebook</a>
+            <a href="#" class="hover:underline">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="text-center text-sm text-white/70 py-4 border-t border-white/20"
+      >
+        © 2025 Rumah Makan Nusantara. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
